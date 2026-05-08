@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>My Todo App</title>
+</head>
+<body>
+<main>
+<div class="header">Todo App</div>
+<div class="stats">
+  <div class="stat-card">
+    <p>Completed</p>
+    <span id="completed-count">0</span>
+  </div>
+
+  <div class="stat-card">
+    <p>Remaining</p>
+    <span id="remaining-count">0</span>
+  </div>
+</div>
+<div class="todo-app">
+<button id="add-task-btn" class="btn main-btn">Add New Task</button>
+<form class="task-form hidden" id="task-form">
+    <div class="form-header">
+        <button id="close-task-btn" class="close-task-btn" type="button">
+            <svg class="close-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48px" height="48px"><path fill="#F44336" d="M21.5 4.5H26.501V43.5H21.5z" transform="rotate(45.001 24 24)" /><path fill="#F44336" d="M21.5 4.5H26.5V43.501H21.5z" transform="rotate(135.008 24 24)" /></svg>
+            </button>
+    </div>
+    <div class="form-body">
+        <label for="title-input" class="task-form-label">Title</label>
+        <input id="title-input" type="text" class="form-control" required value="" />
+        <label for="date-input" class="task-form-label">Date</label>
+        <input id="date-input" class="form-control" type="date" value="" />
+        <label for="description-input" class="task-form-label">Description</label>
+        <textarea id="description-input" class="form-control" cols="30" rows="5"></textarea>
+    </div>
+    <div class="form-footer">
+        <button id="add-or-update-form" class="btn main-btn" type="submit">Add Task</button>
+    </div>
+    
+</form>
+<dialog id="confirm-close-btn-dialog">
+  <div class="dialog-content">
+    <p class="discard-message-text">Discard changes?</p>
+
+    <div class="dialog-buttons">
+      <button class="cancel-btn">Cancel</button>
+      <button class="discard-btn">Discard</button>
+    </div>
+  </div>
+</dialog>
+<div class="display-tasks"></div>
+</div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
