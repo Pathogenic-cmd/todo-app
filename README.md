@@ -49,4 +49,4 @@ This project is a small todo application that allows users to:
 - The form closes and resets automatically after adding/updating tasks.
 
 ##
-- Live Site URL: [Checkout Live site Here]()
+- Live Site URL: [Checkout Live site Here](https://pathogenic-cmd.github.io/todo-app/)
